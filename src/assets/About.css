@@ -1,0 +1,880 @@
+
+/* =========================================
+   CYBEREYE 360 - ABOUT PAGE
+   White & Blue Professional Theme
+========================================= */
+
+.about-page {
+  background: #FFFFFF;
+  color: #334155;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-page p {
+  color: #334155;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page p {
+  margin-top: 0;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  color: #163A5F;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.about-hero {
+  min-height: 620px;
+  padding: 100px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+
+  background:
+    radial-gradient(
+      circle at 85% 50%,
+      rgba(6, 182, 212, 0.10),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #FFFFFF,
+      #F1F5F9
+    );
+}
+
+.about-hero-content {
+  max-width: 650px;
+}
+
+.about-tag,
+.section-heading span,
+.section-label {
+  display: inline-block;
+  color: #2563EB;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.about-hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  margin: 22px 0;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #163A5F;
+}
+
+.about-hero h1 span {
+  color: #2563EB;
+}
+
+.about-hero h2 {
+  font-size: 23px;
+  line-height: 1.5;
+  color: #163A5F;
+  margin-bottom: 22px;
+}
+
+.about-hero p {
+  margin-bottom: 15px;
+  color: #334155;
+}
+
+.about-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  border-radius: 7px;
+  background: #2563EB;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.18);
+}
+
+.about-btn:hover {
+  background: #163A5F;
+  color: #FFFFFF;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(22, 58, 95, 0.2);
+}
+
+/* HERO VISUAL */
+
+.about-hero-visual {
+  width: 380px;
+  height: 380px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cyber-circle {
+  position: absolute;
+  border: 1px solid #06B6D4;
+  border-radius: 50%;
+  animation: rotateCircle 15s linear infinite;
+}
+
+.circle-one {
+  width: 370px;
+  height: 370px;
+  border-style: dashed;
+  opacity: 0.65;
+}
+
+.circle-two {
+  width: 290px;
+  height: 290px;
+  opacity: 0.5;
+}
+
+.circle-three {
+  width: 210px;
+  height: 210px;
+  opacity: 0.35;
+  border-style: dashed;
+}
+
+.cyber-shield {
+  width: 170px;
+  height: 190px;
+
+  background: linear-gradient(
+    145deg,
+    #163A5F,
+    #2563EB
+  );
+
+  border: 1px solid #06B6D4;
+
+  clip-path: polygon(
+    50% 0,
+    95% 18%,
+    88% 72%,
+    50% 100%,
+    12% 72%,
+    5% 18%
+  );
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  filter: drop-shadow(0 0 20px rgba(6, 182, 212, 0.35));
+}
+
+.cyber-shield span {
+  font-size: 30px;
+  color: #FFFFFF;
+}
+
+.cyber-shield h3 {
+  font-size: 35px;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.cyber-shield p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #FFFFFF;
+}
+
+@keyframes rotateCircle {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   COMMON SECTION HEADING
+========================================= */
+
+.about-section,
+.layers-section,
+.technology-section,
+.benefits-section {
+  padding: 90px 9%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin: 15px 0;
+  color: #163A5F;
+  font-weight: 700;
+}
+
+.section-heading p {
+  margin-bottom: 0;
+  color: #334155;
+}
+
+/* =========================================
+   WHO WE ARE
+========================================= */
+
+.who-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.who-card {
+  padding: 35px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #F1F5F9;
+  transition: all 0.3s ease;
+}
+
+.who-card:hover {
+  transform: translateY(-7px);
+  border-color: #06B6D4;
+  box-shadow: 0 10px 30px rgba(22, 58, 95, 0.08);
+}
+
+.who-icon {
+  font-size: 35px;
+  color: #2563EB;
+  margin-bottom: 20px;
+}
+
+.who-card h3 {
+  font-size: 22px;
+  color: #163A5F;
+}
+
+.who-card p {
+  color: #334155;
+}
+
+/* =========================================
+   PROBLEM & SOLUTION
+========================================= */
+
+.problem-section {
+  padding: 90px 9%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+
+  background: #F1F5F9;
+}
+
+.problem-content h2,
+.solution-content h2 {
+  font-size: 32px;
+  margin: 17px 0;
+  color: #163A5F;
+}
+
+.problem-content p,
+.solution-content p {
+  color: #334155;
+}
+
+.problem-list {
+  margin-top: 25px;
+}
+
+.problem-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 17px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.problem-item span {
+  color: #DC2626;
+  font-weight: 700;
+}
+
+.solution-highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 17px 0;
+  color: #163A5F;
+  font-weight: 500;
+}
+
+.solution-highlight span {
+  color: #0891B2;
+  font-weight: 700;
+}
+
+/* =========================================
+   MISSION & VISION
+========================================= */
+
+.mission-section {
+  padding: 90px 9%;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+
+  background: #FFFFFF;
+}
+
+.mission-card {
+  padding: 40px;
+
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.mission-card:hover {
+  border-color: #06B6D4;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(22, 58, 95, 0.07);
+}
+
+.mission-icon {
+  font-size: 38px;
+}
+
+.mission-card h2 {
+  margin: 20px 0;
+  font-size: 28px;
+  color: #2563EB;
+}
+
+.mission-card p {
+  color: #334155;
+}
+
+/* =========================================
+   SECURITY LAYERS
+========================================= */
+
+.layers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.layer-card {
+  position: relative;
+  padding: 30px;
+  min-height: 240px;
+
+  border-radius: 12px;
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.layer-card:hover {
+  transform: translateY(-8px);
+  border-color: #06B6D4;
+
+  box-shadow: 0 10px 30px rgba(22, 58, 95, 0.09);
+}
+
+.layer-icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.layer-card h3 {
+  font-size: 19px;
+  color: #163A5F;
+}
+
+.layer-card p {
+  font-size: 13px;
+  color: #334155;
+  position: relative;
+  z-index: 1;
+}
+
+.layer-number {
+  position: absolute;
+  bottom: 5px;
+  right: 15px;
+
+  color: rgba(22, 58, 95, 0.08);
+  font-size: 50px;
+  font-weight: 800;
+}
+
+/* =========================================
+   AI SECTION
+========================================= */
+
+.ai-section {
+  padding: 100px 9%;
+
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 80px;
+
+  background: #F1F5F9;
+}
+
+.ai-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.ai-glow {
+  width: 230px;
+  height: 230px;
+
+  border: 2px solid #06B6D4;
+  border-radius: 50%;
+
+  background: #FFFFFF;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow:
+    0 0 25px rgba(6, 182, 212, 0.15),
+    inset 0 0 25px rgba(6, 182, 212, 0.08);
+
+  animation: aiPulse 3s infinite;
+}
+
+.ai-glow span {
+  font-size: 75px;
+  font-weight: 800;
+  color: #2563EB;
+}
+
+.ai-glow p {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #163A5F;
+}
+
+@keyframes aiPulse {
+  50% {
+    box-shadow:
+      0 0 45px rgba(6, 182, 212, 0.25),
+      inset 0 0 35px rgba(6, 182, 212, 0.12);
+  }
+}
+
+.ai-content h2 {
+  font-size: 34px;
+  margin: 17px 0;
+  color: #163A5F;
+}
+
+.ai-content p {
+  color: #334155;
+}
+
+.ai-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.ai-feature {
+  font-size: 13px;
+  color: #334155;
+}
+
+.ai-feature span {
+  color: #0891B2;
+  font-weight: 700;
+  margin-right: 9px;
+}
+
+.ai-note {
+  margin-top: 25px;
+  font-size: 13px !important;
+  font-style: italic;
+  color: #64748B !important;
+}
+
+/* =========================================
+   TECHNOLOGIES
+========================================= */
+
+.technology-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.technology-card {
+  padding: 22px;
+
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+
+  color: #163A5F;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  transition: all 0.3s ease;
+}
+
+.technology-card:hover {
+  border-color: #06B6D4;
+  background: #FFFFFF;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(22, 58, 95, 0.07);
+}
+
+.technology-card span {
+  color: #2563EB;
+  font-size: 22px;
+}
+
+/* =========================================
+   DASHBOARD & REPORTING
+========================================= */
+
+.dashboard-section {
+  padding: 90px 9%;
+
+  background: #F1F5F9;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.dashboard-content h2,
+.reporting-content h2 {
+  font-size: 30px;
+  margin: 18px 0;
+  color: #163A5F;
+}
+
+.dashboard-content p,
+.reporting-content p {
+  color: #334155;
+}
+
+.reporting-content ul {
+  padding-left: 20px;
+  color: #334155;
+  line-height: 2.2;
+  font-size: 14px;
+}
+
+.reporting-content li::marker {
+  color: #2563EB;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.benefit-card {
+  padding: 22px 15px;
+
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+
+  font-size: 13px;
+  text-align: center;
+  color: #163A5F;
+
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  border-color: #06B6D4;
+  transform: translateY(-5px);
+  background: #FFFFFF;
+}
+
+.benefit-card span {
+  display: block;
+  font-size: 24px;
+  color: #2563EB;
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   ETHICAL CYBERSECURITY
+========================================= */
+
+.ethical-section {
+  padding: 90px 15%;
+  text-align: center;
+  background: #FFFFFF;
+}
+
+.ethical-icon {
+  font-size: 45px;
+  color: #2563EB;
+  margin-bottom: 20px;
+}
+
+.ethical-section h2 {
+  font-size: 34px;
+  margin: 20px 0;
+  color: #163A5F;
+}
+
+.ethical-section p {
+  color: #334155;
+}
+
+/* =========================================
+   FUTURE
+========================================= */
+
+.future-section {
+  padding: 90px 15%;
+  text-align: center;
+  background: #F1F5F9;
+}
+
+.future-section h2 {
+  font-size: 35px;
+  margin: 20px 0;
+  color: #163A5F;
+}
+
+.future-section p {
+  color: #334155;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.about-cta {
+  padding: 90px 20px;
+  text-align: center;
+
+  background: linear-gradient(
+    120deg,
+    #163A5F,
+    #2563EB
+  );
+}
+
+.about-cta h2 {
+  font-size: 42px;
+  margin-bottom: 5px;
+  color: #FFFFFF;
+}
+
+.about-cta h3 {
+  font-size: 28px;
+  color: #06B6D4;
+}
+
+.about-cta p {
+  color: #FFFFFF;
+  font-size: 17px;
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .about-hero {
+    padding: 80px 6%;
+  }
+
+  .about-hero-visual {
+    width: 300px;
+    height: 300px;
+  }
+
+  .circle-one {
+    width: 290px;
+    height: 290px;
+  }
+
+  .circle-two {
+    width: 230px;
+    height: 230px;
+  }
+
+  .circle-three {
+    width: 170px;
+    height: 170px;
+  }
+
+  .layers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 75px 7%;
+  }
+
+  .about-hero-visual {
+    margin-top: 30px;
+  }
+
+  .about-hero h1 {
+    font-size: 40px;
+  }
+
+  .who-content,
+  .problem-section,
+  .mission-section,
+  .ai-section,
+  .dashboard-section {
+    grid-template-columns: 1fr;
+  }
+
+  .problem-section,
+  .mission-section,
+  .ai-section,
+  .dashboard-section {
+    padding: 65px 7%;
+  }
+
+  .ai-section {
+    gap: 35px;
+  }
+
+  .technology-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+
+  .ethical-section,
+  .future-section {
+    padding: 70px 8%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .about-hero h2 {
+    font-size: 19px;
+  }
+
+  .about-hero-visual {
+    transform: scale(0.85);
+    margin: 0;
+  }
+
+  .layers-grid,
+  .technology-grid,
+  .benefits-grid,
+  .ai-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-section,
+  .layers-section,
+  .technology-section,
+  .benefits-section {
+    padding: 65px 6%;
+  }
+
+  .about-cta h2 {
+    font-size: 32px;
+  }
+
+  .about-cta h3 {
+    font-size: 23px;
+  }
+
+  .mission-card,
+  .who-card,
+  .layer-card {
+    padding: 25px;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .about-page *,
+  .about-page *::before,
+  .about-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+}
