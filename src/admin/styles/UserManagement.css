@@ -1,0 +1,366 @@
+/* =========================
+   USER MANAGEMENT
+========================= */
+
+.admin-user-management {
+    width: 100%;
+    color: #F1F5F9;
+    animation: adminFadeIn 0.4s ease;
+}
+
+/* Page Header */
+
+.admin-users-header {
+    margin-bottom: 25px;
+}
+
+.admin-users-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #F1F5F9;
+    margin: 0 0 8px;
+}
+
+.admin-users-header p {
+    color: #94A3B8;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+.admin-users-header span {
+    color: #38BDF8;
+    font-size: 11px;
+}
+
+/* User Management Card */
+
+.admin-users-card {
+    background: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.admin-users-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.admin-users-card-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #F1F5F9;
+    font-size: 18px;
+    margin: 0;
+}
+
+.admin-users-card-header h3 i {
+    color: #06B6D4;
+}
+
+.admin-users-card-header span {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+/* =========================
+   SEARCH AND FILTERS
+========================= */
+
+.admin-user-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.admin-user-search {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.admin-user-search i {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+.admin-user-search input {
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #F1F5F9;
+    font-size: 13px;
+}
+
+.admin-user-search input::placeholder {
+    color: #64748B;
+}
+
+.admin-user-search:focus-within {
+    border-color: #3B82F6;
+}
+
+.admin-filter-select {
+    height: 44px;
+    background: #111827;
+    border: 1px solid #334155;
+    color: #F1F5F9;
+    border-radius: 8px;
+    padding: 0 12px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.admin-export-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 16px;
+    border: none;
+    border-radius: 8px;
+    background: #3B82F6;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.admin-export-btn:hover {
+    background: #2563EB;
+}
+
+/* =========================
+   USER TABLE
+========================= */
+
+.admin-user-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-user-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-user-table thead {
+    background: #111827;
+}
+
+.admin-user-table th {
+    padding: 15px 12px;
+    color: #94A3B8;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.admin-user-table td {
+    padding: 18px 12px;
+    border-bottom: 1px solid #334155;
+    color: #CBD5E1;
+    font-size: 12px;
+}
+
+.admin-user-table tbody tr {
+    transition: background 0.2s;
+}
+
+.admin-user-table tbody tr:hover {
+    background: #263449;
+}
+
+/* User Avatar */
+
+.admin-table-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-table-avatar {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #3B82F620;
+    color: #38BDF8;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.admin-table-user h4 {
+    color: #F1F5F9;
+    font-size: 12px;
+    margin: 0 0 5px;
+    white-space: nowrap;
+}
+
+.admin-table-user p {
+    font-size: 11px;
+    color: #94A3B8;
+    margin: 0;
+}
+
+/* Role Label */
+
+.admin-role-label {
+    background: #3B82F618;
+    color: #60A5FA;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+/* Action Buttons */
+
+.admin-table-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.admin-action-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background: #111827;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.admin-action-btn.view {
+    color: #38BDF8;
+}
+
+.admin-action-btn.edit {
+    color: #EAB308;
+}
+
+.admin-action-btn.suspend {
+    color: #F87171;
+}
+
+.admin-action-btn:hover:not(:disabled) {
+    background: #334155;
+}
+
+.admin-action-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.admin-empty-table {
+    text-align: center;
+    padding: 40px !important;
+    color: #94A3B8;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.admin-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.admin-pagination p {
+    font-size: 12px;
+    color: #94A3B8;
+    margin: 0;
+}
+
+.admin-pagination-buttons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.admin-pagination-buttons button {
+    width: 34px;
+    height: 34px;
+    background: #111827;
+    color: #94A3B8;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.admin-pagination-buttons button.active {
+    background: #3B82F6;
+    border-color: #3B82F6;
+    color: white;
+}
+
+.admin-pagination-buttons button:hover:not(:disabled) {
+    border-color: #3B82F6;
+}
+
+.admin-pagination-buttons button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Keyboard Accessibility */
+
+.admin-user-management button:focus-visible,
+.admin-user-management select:focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 2px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .admin-users-card {
+        padding: 15px;
+    }
+
+    .admin-user-search {
+        flex-basis: 100%;
+        min-width: 0;
+    }
+
+    .admin-users-header h1 {
+        font-size: 23px;
+    }
+
+    .admin-pagination {
+        justify-content: center;
+    }
+}

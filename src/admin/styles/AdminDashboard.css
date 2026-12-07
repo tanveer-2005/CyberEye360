@@ -1,0 +1,681 @@
+/* =========================
+   ADMIN DASHBOARD
+========================= */
+
+.admin-dashboard {
+    width: 100%;
+    color: #F1F5F9;
+    animation: adminFadeIn 0.4s ease;
+}
+
+@keyframes adminFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Dashboard Header */
+
+.admin-dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-dashboard-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #F1F5F9;
+    margin: 0 0 8px;
+}
+
+.admin-dashboard-header p {
+    font-size: 14px;
+    color: #94A3B8;
+    margin: 0;
+}
+
+/* Date Card */
+
+.admin-date-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 18px;
+
+    background: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+.admin-date-card i {
+    color: #06B6D4;
+    font-size: 22px;
+}
+
+.admin-date-card h4 {
+    color: #F1F5F9;
+    font-size: 13px;
+    margin: 0;
+}
+
+.admin-date-card p {
+    font-size: 11px;
+    color: #94A3B8;
+    margin-top: 4px;
+}
+
+/* Statistics Grid */
+
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* Statistics Card */
+
+.admin-stat-card {
+    background: #1E293B;
+
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    padding: 20px;
+
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.admin-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #3B82F6;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.admin-stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    margin-bottom: 18px;
+}
+
+/* Statistics Icon */
+
+.admin-stat-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+/* Growth Indicator */
+
+.admin-stat-growth {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 5px 9px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    border-radius: 20px;
+}
+
+.admin-stat-growth.positive {
+    color: #22C55E;
+    background: rgba(34, 197, 94, 0.12);
+}
+
+.admin-stat-growth.neutral {
+    color: #EAB308;
+    background: rgba(234, 179, 8, 0.12);
+}
+
+/* Statistics Information */
+
+.admin-stat-info p {
+    color: #94A3B8;
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.admin-stat-info h2 {
+    color: #F1F5F9;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1200px) {
+
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-dashboard-header h1 {
+        font-size: 22px;
+    }
+
+    .admin-date-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/* =========================
+   DASHBOARD CHARTS
+========================= */
+
+.admin-charts-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* Common Chart Card */
+
+.admin-chart-card {
+    min-width: 0;
+    background: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 22px;
+    transition: border-color 0.25s ease;
+}
+
+.admin-chart-card:hover {
+    border-color: #3B82F6;
+}
+
+/* Chart Header */
+
+.admin-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.admin-chart-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #F1F5F9;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.admin-chart-header h3 i {
+    color: #06B6D4;
+    font-size: 19px;
+}
+
+.admin-chart-description {
+    font-size: 12px;
+    color: #94A3B8;
+    margin: 0 0 25px;
+}
+
+/* Date Range Dropdown */
+
+.admin-chart-select {
+    background: #111827;
+    color: #F1F5F9;
+
+    border: 1px solid #334155;
+    border-radius: 6px;
+
+    padding: 8px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.admin-chart-select:focus {
+    outline: 1px solid #3B82F6;
+}
+
+/* Area Chart */
+
+.admin-area-chart {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Severity Chart */
+
+.admin-severity-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.admin-donut-wrapper {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Donut Center Text */
+
+.admin-donut-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    pointer-events: none;
+}
+
+.admin-donut-center h2 {
+    font-size: 30px;
+    color: #F1F5F9;
+    font-weight: 700;
+    margin: 0;
+}
+
+.admin-donut-center p {
+    color: #94A3B8;
+    font-size: 12px;
+    margin: 4px 0 0;
+}
+
+/* Severity Legend */
+
+.admin-severity-legend {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 130px;
+}
+
+.admin-severity-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #334155;
+}
+
+.admin-severity-item:last-child {
+    border-bottom: none;
+}
+
+.admin-severity-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+.admin-severity-name {
+    font-size: 12px;
+    color: #94A3B8;
+    flex: 1;
+}
+
+.admin-severity-value {
+    font-size: 12px;
+    font-weight: 600;
+    color: #F1F5F9;
+    white-space: nowrap;
+}
+
+/* Responsive Charts */
+
+@media (max-width: 1400px) {
+    .admin-severity-container {
+        flex-direction: column;
+    }
+
+    .admin-donut-wrapper {
+        width: 100%;
+    }
+
+    .admin-severity-legend {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1100px) {
+    .admin-charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-severity-container {
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 700px) {
+    .admin-severity-container {
+        flex-direction: column;
+    }
+
+    .admin-chart-card {
+        padding: 15px;
+    }
+}
+/* =========================
+   DASHBOARD BOTTOM SECTION
+========================= */
+
+.admin-bottom-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* Common Section Cards */
+
+.admin-activity-card,
+.admin-service-card {
+    min-width: 0;
+
+    background: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    padding: 22px;
+
+    transition: border-color 0.25s ease;
+}
+
+.admin-activity-card:hover,
+.admin-service-card:hover {
+    border-color: #3B82F6;
+}
+
+/* Section Header */
+
+.admin-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-bottom: 8px;
+}
+
+.admin-section-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #F1F5F9;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.admin-section-header h3 i {
+    color: #06B6D4;
+    font-size: 19px;
+}
+
+.admin-demo-label {
+    background: #111827;
+    color: #94A3B8;
+
+    border: 1px solid #334155;
+    border-radius: 6px;
+
+    padding: 5px 8px;
+    font-size: 10px;
+}
+
+.admin-section-description {
+    color: #94A3B8;
+    font-size: 12px;
+    margin: 0 0 20px;
+}
+
+/* =========================
+   RECENT ACTIVITY
+========================= */
+
+.admin-activity-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-activity-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid #334155;
+}
+
+.admin-activity-item:last-child {
+    border-bottom: none;
+}
+
+.admin-activity-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.admin-activity-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-activity-info h4 {
+    color: #F1F5F9;
+    font-size: 13px;
+    font-weight: 600;
+
+    margin: 0 0 6px;
+}
+
+.admin-activity-info p {
+    color: #94A3B8;
+    font-size: 12px;
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+.admin-activity-time {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #94A3B8;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* =========================
+   SERVICE STATUS
+========================= */
+
+.admin-service-overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font-size: 12px;
+    color: #94A3B8;
+
+    margin-bottom: 10px;
+}
+
+.admin-service-overview strong {
+    color: #F1F5F9;
+    font-size: 14px;
+}
+
+.admin-service-progress {
+    height: 7px;
+
+    background: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+
+    margin-bottom: 15px;
+}
+
+.admin-service-progress-fill {
+    height: 100%;
+    background: #22C55E;
+    border-radius: 10px;
+
+    transition: width 0.4s ease;
+}
+
+.admin-service-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-service-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #334155;
+}
+
+.admin-service-item:last-child {
+    border-bottom: none;
+}
+
+.admin-service-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #F1F5F9;
+    font-size: 13px;
+}
+
+.admin-service-name i {
+    width: 18px;
+    color: #06B6D4;
+    font-size: 16px;
+    text-align: center;
+}
+
+.admin-service-state {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.admin-service-dot {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.admin-service-state.online {
+    color: #22C55E;
+}
+
+.admin-service-state.offline {
+    color: #F87171;
+}
+
+.admin-service-state.pending {
+    color: #EAB308;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1100px) {
+
+    .admin-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .admin-activity-card,
+    .admin-service-card {
+        padding: 15px;
+    }
+
+    .admin-activity-item {
+        flex-wrap: wrap;
+    }
+
+    .admin-activity-time {
+        margin-left: 58px;
+    }
+
+    .admin-section-header h3 {
+        font-size: 15px;
+    }
+
+    .admin-service-name {
+        font-size: 12px;
+    }
+}
